@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+.ajouterProduitImg{
+    width: 250px;
+}
+
+#ajouterProduit {
+    display: flex;
+    flex-wrap: wrap; /* Permet de passer à la ligne si trop de produits */
+    gap: 20px;       /* Espace entre les cartes */
+    justify-content: flex-start; /* Alignement horizontal */
+}
+
+#ajouterProduit .card {
+    flex: 1 1 250px; /* Largeur minimum 250px, peut s’étirer */
+    max-width: 300px;
+}
+
+#list-products{
+    display: flex;
+    flex-wrap: wrap; /* Permet de passer à la ligne si trop de produits */
+    gap: 20px;       /* Espace entre les cartes */
+    justify-content: flex-start; /* Alignement horizontal */
+}
+
+#list-products .card {
+    flex: 1 1 250px; /* Largeur minimum 250px, peut s’étirer */
+    max-width: 300px;
+}
+
+.other-link{
+    color: black;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    transition: all .5s ease;
+}
+
+.other-link:hover{
+    color: rgb(216, 13, 13);
+}
+
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background-image: url('/images/beer2.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.product-img {
+    height: 200px;          /* Même hauteur pour toutes les images */
+    object-fit: cover;      /* Remplir sans déformer */
+    width: 100%;            /* Largeur complète */
+}
